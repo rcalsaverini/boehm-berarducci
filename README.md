@@ -1,5 +1,9 @@
 # boehm-berarducci
 
+**Maturity: Experimental.** A comparative programming-language study, not a production functional-programming library.
+
+The central experiment is to encode the same sum and product types as eliminators in languages with different type systems. For example, a Maybe value chooses between a default result and a function applied to its contained value. Compare the [Go](go/maybe.go) and [Python](python/boehmberarducci/maybe.py) implementations to see how that idea is expressed in different languages.
+
 Implementations of [Boehm-Berarducci encodings](https://okmij.org/ftp/tagless-final/course/Boehm-Berarducci.html) for elementary algebraic data types across multiple programming languages.
 
 Boehm-Berarducci encoding is the typed lambda calculus analogue of Church encoding: algebraic data types (Maybe, Either, Pair, Free, …) are represented purely as higher-order functions, with no constructors or pattern matching — only function application. This makes it a fun lens for comparing how different type systems express the same idea.
